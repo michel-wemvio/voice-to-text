@@ -1,0 +1,31 @@
+{
+  "_README": "VoiceRecord-Einstellungen. Nach dem Aendern VoiceRecord neu starten (Tray -> Beenden, dann neu starten). Alle Zeilen, deren Name mit _ beginnt, sind nur Hinweise und werden ignoriert. Bei Tippfehler oder ungueltigem Wert nutzt VoiceRecord automatisch den sicheren Standard - kaputt gehen kann nichts.",
+
+  "hotkey": "<f13>",
+  "_hinweis_hotkey": "Tastatur-Umschalter fuer Aufnahme an/aus. Aktuell <f13> - eine Stream-Deck-/Makrotaste, die auf normalen Tastaturen nicht existiert und die keine App (Cursor, Chrome, Claude, ChatGPT) belegt. Im Stream Deck: Aktion 'Hotkey' -> Taste F13. Andere Formate moeglich, z.B. <ctrl>+<alt>+<space>.",
+
+  "mouse_button": null,
+  "_hinweis_mouse_button": "x2 = Seitentaste vor (Btn5), x1 = Seitentaste zurueck (Btn4), null = Maustaste aus.",
+
+  "input_device": "",
+  "_hinweis_input_device": "Name (oder eindeutiger Teil davon) des Mikrofons. Leer (\"\") = Windows-Standardgeraet. Ein festgelegtes, fehlendes Mikrofon wird nie durch ein anderes ersetzt. Geraet verbinden und F13 erneut druecken; VoiceRecord erneuert bei Audiofehlern die Geraeteliste. Windows WASAPI wird bevorzugt.",
+
+  "auto_paste": true,
+  "_hinweis_auto_paste": "true = harmlosen erkannten Text automatisch einfuegen (Strg+V). Riskante Befehle gehen IMMER ins Review-Fenster, nie automatisch. Es wird NIE Enter gedrueckt.",
+
+  "auto_stop": false,
+  "_hinweis_auto_stop": "Startwert fuer 'Auto-Stop bei Stille'. Im Tray-Menue jederzeit umschaltbar. false = Aufnahme endet nur per Maustaste/Hotkey (keine Denkpausen-Abbrueche).",
+
+  "silence_seconds": 2.5,
+  "silence_rms": 0.015,
+  "min_record_seconds": 0.6,
+  "_hinweis_stille": "Nur relevant, wenn auto_stop an ist. silence_seconds = Sekunden Stille bis zum Auto-Stop; silence_rms = Empfindlichkeit (kleiner = empfindlicher, mikrofonabhaengig); min_record_seconds = Mindest-Aufnahmedauer, bevor gestoppt werden darf.",
+
+  "model_name": "large-v3",
+  "model_fallback": "large-v3-turbo",
+  "beam_size": 1,
+  "_hinweis_engine": "model_name = Whisper-Modell; model_fallback wird genutzt, wenn model_name nicht ladbar ist. beam_size 1 = schnell (greedy), 5 = evtl. minimal genauer, aber langsamer.",
+
+  "overlay_position": "window",
+  "_hinweis_overlay_position": "Live-Sprechwelle beim Aufnehmen: 'window' = unten mittig im aktiven Fenster, 'cursor' = neben dem Mauszeiger, 'off' = ganz aus."
+}

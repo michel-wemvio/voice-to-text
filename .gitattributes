@@ -1,0 +1,5 @@
+# PII-Riegel: sh-Skript, mit CRLF bricht es ab ("bad interpreter")
+.githooks/pre-commit text eol=lf
+
+# Riegel: sh-Skript, mit CRLF bricht es ab
+.githooks/pre-push text eol=lf

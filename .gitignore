@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtuelle Umgebung
+.venv/
+venv/
+
+# PyInstaller Build-Artefakte
+build/
+dist/
+
+# Logs
+*.log
+
+# Betriebssystem / Editor
+Thumbs.db
+.DS_Store
+
+# Cursor-Workspace-Einstellungen (geraetespezifisch)
+.vscode/settings.json
+
+# Geraete-Override (anderes Mikro/Hotkey pro Rechner) - bleibt absichtlich lokal,
+# damit die versionierte settings.json auf keinem Rechner verstellt wird.
+settings.local.json
+
+# App-Symbol wird mit assets/make_icon.py erzeugt (vor dem EXE-Bau)
+assets/voicerecord.ico
+assets/voicerecord.png

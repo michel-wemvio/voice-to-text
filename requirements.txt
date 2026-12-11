@@ -1,0 +1,20 @@
+# VoiceRecord — Dependencies (Stand Phase 4)
+
+# Engine / Audio
+faster-whisper>=1.1.0
+sounddevice>=0.4.6
+numpy>=1.24
+
+# Hotkey + Maustaste + Zwischenablage
+pynput>=1.7.6          # globaler Hotkey + Maustaste 4/5
+pywin32>=306           # Zwischenablage (win32clipboard)
+
+# Tray-Icon
+pystray>=0.19          # Tray-Icon
+pillow>=10.0           # Icon-Bild fuer pystray
+
+# Review-Fenster (modernes HTML/CSS-Fenster via nativer WebView2)
+pywebview>=5.0         # nutzt das auf Windows 11 vorhandene WebView2-Runtime
+
+# GPU-Pfad (NVIDIA, CUDA 12 + cuDNN 9) — einmalig zusaetzlich installieren:
+# pip install nvidia-cublas-cu12 nvidia-cudnn-cu12

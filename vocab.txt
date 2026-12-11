@@ -1,0 +1,39 @@
+# ===================================================================
+#  VoiceRecord - Woerterbuch / Replacement-Rules
+# ===================================================================
+#  Korrigiert automatisch falsch erkannte Fachbegriffe NACH der
+#  Transkription - bevor der Text in die Zwischenablage geht.
+#
+#  Eine Regel pro Zeile:        falsch = richtig
+#     links  = wie Whisper es faelschlich schreibt
+#              (Gross-/Kleinschreibung egal, ganze Woerter)
+#     rechts = wie es richtig heissen soll (wird exakt so eingesetzt)
+#
+#  Zeilen mit # am Anfang sind Kommentare und werden ignoriert.
+#  Mehrere Hoervarianten? Einfach je eine eigene Zeile anlegen.
+#  Nach dem Speichern wirkt es SOFORT - kein Neustart noetig.
+# ===================================================================
+
+# --- aus dem Hardtest vom 28.06.2026 ---
+Fahrraum = VRAM
+Barraum = VRAM
+Bahnraum = VRAM
+WPU = GPU
+WP-Uhr = GPU
+recordtest.py = record_test.py
+Faster Whisper = faster-whisper
+FasterWhisper = faster-whisper
+FastWisper = faster-whisper
+Voice Record = VoiceRecord
+Large Version 3 = large-v3
+Badged Inference = Batched Inference
+
+# --- gaengige Tool-/Coding-Begriffe ---
+Cloud Code = Claude Code
+Github = GitHub
+Power Shell = PowerShell
+Remove Item = Remove-Item
+
+# --- Hier kannst du selbst weitere Begriffe ergaenzen, z.B.: ---
+# Kursor = Cursor
+# Repositorium = Repository

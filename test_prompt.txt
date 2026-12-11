@@ -1,0 +1,30 @@
+==================================================================
+  VOICERECORD - HARTER DIKTAT-TEST
+  Sprich den folgenden Text moeglichst natuerlich ein.
+  (Ruhig in normalem Tempo, so wie du wirklich diktierst.)
+==================================================================
+
+Hier ist eine komplexe Aufgabe fuer unser VoiceRecord-Projekt.
+Bitte refactore die Transkriptions-Pipeline in record_test.py so,
+dass wir die BatchedInferencePipeline von faster-whisper
+standardmaessig nutzen, aber mit einem sauberen Fallback auf den
+normalen Pfad, falls die GPU nur acht Gigabyte VRAM hat oder
+CUDA zwoelf nicht verfuegbar ist.
+
+Lege ausserdem eine settings-json an, in der wir das Modell
+large-v3, die beam-size, den Hotkey, die Maustaste und die
+Auto-Paste-Option konfigurieren koennen, ohne den Code anzufassen.
+Achte darauf, dass der Gefahren-Scan weiterhin riskante Befehle
+wie git reset hard oder Remove-Item zuverlaessig erkennt und ins
+Review-Fenster schickt, statt sie automatisch einzufuegen.
+
+Danach committe die Aenderungen auf einem neuen Branch namens
+feature-settings, erstelle einen Pull Request auf GitHub und
+schreibe in die Commit-Message eine kurze deutsche Zusammenfassung.
+Teste zum Schluss den kompletten Workflow einmal durch: aufnehmen,
+transkribieren, einfuegen, und pruefe, ob die Latenz unter zwei
+Sekunden bleibt.
+
+==================================================================
+  Fertig gesprochen? -> ENTER im schwarzen Fenster druecken.
+==================================================================
